@@ -20,7 +20,7 @@ Go to Menu>Surveys page then tap the Survey’s title or the open icon (>) to su
 
 Go to Menu>Upload Queue to access all your pending survey responses. Any unsuccessful survey submission, due to network or authentication error, will be listed on this page. To review your responses prior to uploading, tap the survey name. To upload all simply tap the upload icon located at the top right corner of the header. To upload single survey response, tap the upload icon of the survey. To delete individual survey response tap the survey name and then the trash icon.
 
-<!-- ![](https://web.ohmage.org/ohmage/ohmagex-screens/screen7.png) -->
+![Upload queue screenshot](https://github.com/ucla/UCLA-MDS-DOC/blob/master/upload%20queue%20screenshot.JPG)
 
 # Setting Up Reminders
 
