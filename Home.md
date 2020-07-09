@@ -8,7 +8,7 @@ To go to other pages in the app, tap the menu icon located at the top left of th
 
 To download a campaign, go to Menu>Campaigns page then tap the campaign’s download icon. Each campaign will have (i) icon to view its additional information. Once the campaign has successfully downloaded to your device a trash icon will appear which allows you to delete the icon from your device. All your downloaded campaigns will be listed at the top of the list.
 
-<!-- ![](https://web.ohmage.org/ohmage/ohmagex-screens/screen2.png) -->
+![Campaigns screenshot](https://github.com/ucla/UCLA-MDS-DOC/blob/master/campaigns%20screenshot.JPG)
 
 # Taking Surveys
 
