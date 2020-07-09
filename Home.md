@@ -14,7 +14,7 @@ To download a campaign, go to Menu>Campaigns page then tap the campaign’s down
 
 Go to Menu>Surveys page then tap the Survey’s title or the open icon (>) to submit your survey responses. It should be noted that you are able to take a survey already listed on this page regardless of the availability of a network connection!
 
-<!-- ![](https://web.ohmage.org/ohmage/ohmagex-screens/screen4.png) -->
+![Surveys page screenshot](https://github.com/ucla/UCLA-MDS-DOC/blob/master/surveys%20screenshot.png)
 
 # Uploading Pending Responses
 
