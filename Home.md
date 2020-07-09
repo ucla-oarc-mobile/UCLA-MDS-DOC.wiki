@@ -33,4 +33,4 @@ To set a reminder for a survey, go to Menu>Reminders then tap then add (+) icon.
 (On mobile app) To change your current password, go to Menu > Profile then tap 'Change Password' button. Enter your current and new password, then confirm your new password and tap ''Change Password' button.
 (On web app) Click your username, located on the right corner of the header then click 'Change Password'. Enter your current password and your new password, confirm your new password then click 'Submit'.
 
-<!-- ![](https://web.ohmage.org/ohmage/ohmagex-screens/screen8.png) -->
+![Change password screenshot](https://github.com/ucla/UCLA-MDS-DOC/blob/master/change%20password%20screenshot.JPG)
