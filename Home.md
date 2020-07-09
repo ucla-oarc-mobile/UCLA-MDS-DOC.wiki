@@ -26,7 +26,7 @@ Go to Menu>Upload Queue to access all your pending survey responses. Any unsucce
 
 To set a reminder for a survey, go to Menu>Reminders then tap then add (+) icon. Select the survey from the drop down list then fill in the form according to your preference then save. Make sure that the reminder is set to “On”. To suppress a reminder, simply turn it to “Off”. To delete a reminder, tap Edit or the survey name then tap ‘Delete’ button.
 
-<!-- ![](https://web.ohmage.org/ohmage/ohmagex-screens/screen6.png) -->
+![Reminders screenshot](https://github.com/ucla/UCLA-MDS-DOC/blob/master/reminders%20screenshot.JPG)
 
 # Changing Password 
 
