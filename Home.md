@@ -2,7 +2,7 @@
 
 To go to other pages in the app, tap the menu icon located at the top left of the header then tap the module name. To exit the menu, tap the ‘X’ button.
 
-# ![](https://web.ohmage.org/ohmage/ohmagex-screens/screen5.png)
+#![](https://web.ohmage.org/ohmage/ohmagex-screens/screen5.png)
 
 # Downloading Campaigns
 
